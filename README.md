@@ -8,10 +8,7 @@ Hey, I’m **Likki**.
 
 - **Session Bridge** — Prevented unchanged Gemini session files from renewing cooldowns, fixed concurrent task updates that could silently undo committed fields, and added argument validation to quota CLI commands. [PR #65](https://github.com/jordanrburger/session-bridge/pull/65) · [Issue #64](https://github.com/jordanrburger/session-bridge/issues/64) · [PR #49](https://github.com/jordanrburger/session-bridge/pull/49) · [Issue #48](https://github.com/jordanrburger/session-bridge/issues/48) · [PR #46](https://github.com/jordanrburger/session-bridge/pull/46)
 - **WhisperKey** — Fixed a read-aloud bug that made the narrator repeat a chapter heading when the file started with a blank line. [PR #18](https://github.com/ozkanerbatuhan/whisperkey/pull/18)
-
-### Open pull requests
-
-- **Sill** — Proposed releasing retired audio decoders during recording and fixing a startup race that can leave a screen stream frozen. [Issue #643](https://github.com/Saffsanity/sill/issues/643) · [PR #644](https://github.com/Saffsanity/sill/pull/644) · [Issue #645](https://github.com/Saffsanity/sill/issues/645) · [PR #646](https://github.com/Saffsanity/sill/pull/646)
+- **Sill** — Fixed audio decoder retention during recording and a startup race that could leave a screen stream frozen. Both fixes merged with follow-up regression coverage. Capture startup [issue #645](https://github.com/Saffsanity/sill/issues/645), [PR #646](https://github.com/Saffsanity/sill/pull/646), [upstream #653](https://github.com/Saffsanity/sill/pull/653) · Audio decoders [issue #643](https://github.com/Saffsanity/sill/issues/643), [PR #644](https://github.com/Saffsanity/sill/pull/644), [upstream #654](https://github.com/Saffsanity/sill/pull/654)
 
 ### Bug reports
 
